@@ -9,4 +9,4 @@ MIT
 
 <br/>
 
-<h3><a href="http://flowpaper.com/">Read more about FlowPaper and its abilities to create flip books and other publications at its home page</a></h3>
+<h3><a href="https://github.com/flexpaper/flipbook-maker-tools">Read more about FlowPaper and its abilities to create flip books and other publications at its home page</a></h3>
