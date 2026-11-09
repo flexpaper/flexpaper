@@ -9,4 +9,4 @@ MIT
 
 <br/>
 
-<h3><a href="https://github.com/flexpaper/flipbook-maker-tools">Read more about FlowPaper compare it to similar tools</a></h3>
+<h3><a href="https://github.com/flexpaper/flipbook-maker-tools">Read more about FlowPaper and compare it to similar tools</a></h3>
